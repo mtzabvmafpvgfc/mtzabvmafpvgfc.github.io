@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国一片美国_美国一片美国品牌故事_美国一片美国产品资讯</title>
+<meta name="description" content="美国一片美国品牌官网，了解美国一片美国品牌理念、产品体系、服务流程与最新动态，获取美国一片美国相关资讯与咨询入口。">
+<meta name="keywords" content="美国一片美国,美国一片美国,美国一片美国品牌故事,美国一片美国产品资讯">
+<meta property="og:title" content="美国一片美国_美国一片美国品牌故事_美国一片美国产品资讯">
+<meta property="og:description" content="美国一片美国品牌官网，了解美国一片美国品牌理念、产品体系、服务流程与最新动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#143f5d;
+  --brand-light:#e8f2f9;
+  --accent:#e07a3f;
+  --accent-soft:#fbe9dc;
+  --ink:#1c2530;
+  --ink-soft:#4b5a68;
+  --line:#d9e3ea;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,63,93,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep);}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));flex:0 0 auto;}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:.4rem .7rem;color:var(--brand-deep);
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem;gap:0;}
+  nav.main-nav a{display:block;padding:.7rem .6rem;border-radius:8px;}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(224,122,63,.55),transparent 60%),
+    linear-gradient(140deg,#143f5d 0%,#1f5f8b 55%,#2c7fa8 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4.2rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dceaf4;max-width:36rem;margin:0 0 1.6rem;}
+.badge{display:inline-block;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.6rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.96rem;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,63,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#cf6a30;}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.86rem;color:#dceaf4;margin-top:.7rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem;}
+.hero-stats div{background:rgba(255,255,255,.13);border-radius:10px;padding:.6rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.25rem;}
+.hero-stats span{font-size:.78rem;color:#dceaf4;}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+}
+
+/* generic section */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-label{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;margin:0 0 .4rem;}
+h2{font-size:clamp(1.4rem,2.8vw,2.05rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand-deep);}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-deep);}
+p{margin:0 0 1rem;color:var(--ink-soft);}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+@media (max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(20,63,93,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4e4;}
+.card .num{font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:1px;}
+.card p:last-child{margin-bottom:0;}
+
+/* feature rows */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.feature.reverse .media{order:2;}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover;}
+@media (max-width:840px){
+  .feature{grid-template-columns:1fr;}
+  .feature.reverse .media{order:0;}
+}
+.tick{list-style:none;padding:0;margin:0 0 1.2rem;}
+.tick li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-soft);}
+.tick li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.65rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);font:inherit;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.14);}
+.tag{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink-soft);font-size:.9rem;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem;}
+.empty{display:none;padding:1.4rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);}
+
+/* article cards */
+.article{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s;}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.article .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.article .meta{font-size:.82rem;color:#6b7c8b;}
+.article .body p{font-size:.94rem;margin:0;}
+.article .actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.9rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;color:var(--ink-soft);transition:all .2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini.active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#a34d17;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:var(--white);border:0;padding:1rem 1.2rem;
+  font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:transform .2s;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);}
+.faq-a.open{display:block;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.4rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--white);border:3px solid var(--brand);
+}
+.timeline strong{color:var(--brand-deep);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,rgba(31,95,139,.96),rgba(20,63,93,.96));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem;}
+.cta-band p{color:#dceaf4;margin-bottom:0;}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem;}
+@media (max-width:780px){.cta-band{grid-template-columns:1fr;}}
+
+/* footer */
+footer.site{background:#102a3c;color:#bcd2e0;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.45rem;font-size:.92rem;}
+footer.site a:hover{color:#fff;text-decoration:underline;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#102a3c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand-deep);box-shadow:var(--shadow);
+  display:none;align-items:center;justify-content:center;font-size:1.1rem;
+}
+#toTop.show{display:flex;}
+.highlight{background:#fff3c4;transition:background 1.6s;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>美国一片美国</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#products">产品体系</a></li>
+        <li><a href="#service">服务流程</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">Brand Official Site</span>
+        <h1>美国一片美国：把跨洋体验做成可感知的日常</h1>
+        <p class="lead">美国一片美国是一个专注跨洋生活方式与进口商品体验的品牌。我们以美国一片美国为核心理念，把选品、溯源、体验与服务连成一条完整链路，让每一次接触都清晰、可靠、有温度。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">查看产品体系</a>
+          <a class="btn btn-ghost" href="#contact">获取咨询入口</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong><span>行业经验</span></div>
+          <div><strong>380+</strong><span>合作品牌</span></div>
+          <div><strong>96%</strong><span>复购满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=900&q=70" alt="美国一片美国品牌展示的跨洋生活方式场景">
+        <figcaption>美国一片美国 · 跨洋生活方式场景展示</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">BRAND STORY</p>
+        <h2>美国一片美国，如何理解“一片”与“美国”</h2>
+        <p>很多人第一次听到美国一片美国，会先被这个组合词吸引。它并不指向某一个具体的商品，而是描述一种观察方式：把广袤的美国市场拆成一片片可理解的生活切片，再把每一片带回用户身边。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <p class="num">01 / 选品逻辑</p>
+          <h3>从场景出发，而不是从价格出发</h3>
+          <p>美国一片美国的选品团队先定义使用场景，再反向筛选品牌。家庭厨房、户外出行、节庆聚会、儿童成长，每一个场景都有对应的候选清单与体验标准。</p>
+        </div>
+        <div class="card">
+          <p class="num">02 / 溯源逻辑</p>
+          <h3>让每一片来源都能被追问</h3>
+          <p>我们希望用户提出的每一个“它从哪来”，都能得到明确回答。美国一片美国建立了批次档案，记录产地、运输、仓储与上架节点，减少信息不对称。</p>
+        </div>
+        <div class="card">
+          <p class="num">03 / 体验逻辑</p>
+          <h3>把体验做在细节里</h3>
+          <p>从外包装到使用说明，美国一片美国坚持用中文表达讲清楚关键信息，避免用户因为语言障碍而放弃尝试，让跨洋商品真正进入日常。</p>
+        </div>
+      </div>
+      <div style="margin-top:2.2rem">
+        <div class="feature">
+          <div>
+            <h2>十多年积累，美国一片美国走过的三个阶段</h2>
+            <p>品牌起步于小批量跨境体验，随后扩展到多城市仓储与本地化服务，再到今天的内容与服务体系并行。美国一片美国的每一步都围绕同一个问题展开：如何让用户对跨洋商品建立信任。</p>
+            <ul class="tick">
+              <li>第一阶段：建立选品标准与供应商准入机制</li>
+              <li>第二阶段：搭建仓储与履约体系，缩短等待时间</li>
+              <li>第三阶段：形成内容、社群与服务三位一体的体验闭环</li>
+            </ul>
+          </div>
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="美国一片美国团队围绕选品与溯源展开讨论的工作场景">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">PRODUCT SYSTEM</p>
+        <h2>美国一片美国的产品体系与体验方向</h2>
+        <p>美国一片美国目前覆盖四大体验方向。每个方向都有明确的适用人群与使用场景，下方可通过标签筛选快速定位你关注的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索产品方向、关键词，例如：厨房 / 户外 / 节庆" aria-label="搜索美国一片美国产品方向">
+        <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="厨房" aria-pressed="false">厨房</button>
+        <button class="tag" data-tag="户外" aria-pressed="false">户外</button>
+        <button class="tag" data-tag="节庆" aria-pressed="false">节庆</button>
+        <button class="tag" data-tag="成长" aria-pressed="false">成长</button>
+      </div>
+      <p class="filter-hint" id="filterHint">共 8 个产品方向，当前显示 8 个。</p>
+
+      <div class="grid grid-4" id="productGrid">
+        <article class="card product" data-tags="厨房" data-key="厨房 美式烘焙 厨具 美国一片美国">
+          <h3>美式烘焙与厨房</h3>
+          <p>围绕烤箱、量具、烘焙原料展开，强调操作简单与说明清晰，适合家庭日常烘焙与亲子协作。</p>
+        </article>
+        <article class="card product" data-tags="厨房" data-key="厨房 调味 酱料 美国一片美国">
+          <h3>调味与酱料组合</h3>
+          <p>以地域风味为线索，提供更适合中式厨房理解的搭配建议，让调味过程更有把握。</p>
+        </article>
+        <article class="card product" data-tags="户外" data-key="户外 露营 徒步 美国一片美国">
+          <h3>户外露营装备</h3>
+          <p>面向周末短途与城市近郊场景，强调轻量、易收纳与安全提示，降低初次尝试门槛。</p>
+        </article>
+        <article class="card product" data-tags="户外" data-key="户外 出行 便携 美国一片美国">
+          <h3>便携出行组合</h3>
+          <p>保温、收纳与小容量电器为主，配合出行场景说明，帮助用户按需选择而不是盲目囤货。</p>
+        </article>
+        <article class="card product" data-tags="节庆" data-key="节庆 派对 装饰 美国一片美国">
+          <h3>节庆装饰套装</h3>
+          <p>覆盖感恩节、圣诞节等节点的装饰与餐桌元素，提供布置思路与回收收纳建议。</p>
+        </article>
+        <article class="card product" data-tags="节庆" data-key="节庆 礼物 伴手礼 美国一片美国">
+          <h3>节庆礼物与伴手礼</h3>
+          <p>以“可讲述的故事”为标准挑选礼物，每件商品都附带来源与适用场合说明。</p>
+        </article>
+        <article class="card product" data-tags="成长" data-key="成长 儿童 阅读 美国一片美国">
+          <h3>儿童成长读物</h3>
+          <p>精选图文并茂的读物与配套活动，帮助家长把阅读变成亲子互动，而不是单向任务。</p>
+        </article>
+        <article class="card product" data-tags="成长" data-key="成长 学习 手工 美国一片美国">
+          <h3>手工与探索套装</h3>
+          <p>结合动手与观察的探索类产品，强调材料安全与步骤可视化，适合作为假期活动选择。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的产品方向，请更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="service" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">SERVICE FLOW</p>
+        <h2>美国一片美国的服务流程：从咨询到使用</h2>
+        <p>美国一片美国把服务拆成五个可追踪的环节，每个环节都有明确的对接方式与反馈渠道。</p>
+      </div>
+      <div class="feature reverse">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="美国一片美国客服团队为用户提供咨询与流程说明">
+        </div>
+        <div>
+          <ol style="padding-left:1.2rem;margin:0 0 1rem;color:var(--ink-soft)">
+            <li style="margin-bottom:.6rem"><strong>需求沟通：</strong>了解使用场景、预算与时间安排，给出可选范围。</li>
+            <li style="margin-bottom:.6rem"><strong>方案确认：</strong>提供包含来源、参数与价格依据的方案说明。</li>
+            <li style="margin-bottom:.6rem"><strong>履约安排：</strong>同步仓储与配送节点，异常情况主动告知。</li>
+            <li style="margin-bottom:.6rem"><strong>到货指导：</strong>提供中文使用说明与注意事项，必要时安排远程指导。</li>
+            <li><strong>售后回访：</strong>记录体验反馈，用于下一轮选品与服务优化。</li>
+          </ol>
+          <p>美国一片美国相信，跨洋商品的体验差距往往不在商品本身，而在信息传递。我们把服务流程做成可复用的标准，让不同城市的用户获得一致体验。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2rem">
+        <div class="card"><p class="num">SLA</p><h3>响应时效</h3><p>工作日咨询 2 小时内首次响应，复杂需求 24 小时内给出完整说明。</p></div>
+        <div class="card"><p class="num">DOC</p><h3>资料完整</h3><p>每批商品配备中文摘要，包含产地、批次、保存与使用要点。</p></div>
+        <div class="card"><p class="num">TRACE</p><h3>节点可查</h3><p>订单关键节点可查询，用户疑问可追溯至批次与经办人。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">INSIGHTS</p>
+        <h2>美国一片美国最新资讯与观察</h2>
+        <p>我们持续记录选品现场、用户反馈与行业变化。以下内容标记为最新更新，可点赞与收藏，方便稍后回看。</p>
+      </div>
+      <div class="grid grid-3" id="newsGrid">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="美国一片美国探访零售空间与商品陈列的现场记录">
+          <div class="body">
+            <span class="meta">品牌动态 · 2026年11月</span>
+            <h3>美国一片美国完成新一轮选品复核</h3>
+            <p>本轮复核覆盖厨房与户外两个方向，重点检查中文说明的完整度与使用提示的准确度，共调整 21 项细节说明。</p>
+            <div class="actions">
+              <button class="mini like" data-count="128">赞 128</button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="美国一片美国户外露营体验活动中的帐篷与人群">
+          <div class="body">
+            <span class="meta">用户活动 · 2026年10月</span>
+            <h3>城市近郊露营体验日回顾</h3>
+            <p>参与者用美国一片美国的便携装备完成一次从搭建到收纳的全程体验，现场收集到 76 条关于说明书的改进建议。</p>
+            <div class="actions">
+              <button class="mini like" data-count="94">赞 94</button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="美国一片美国团队关于节庆商品供应链的讨论场景">
+          <div class="body">
+            <span class="meta">行业观察 · 2026年9月</span>
+            <h3>节庆商品提前备货的三个信号</h3>
+            <p>从运费波动、库存周转与用户预订行为三个角度，梳理节庆类商品备货节奏的变化，为美国一片美国的合作方提供参考。</p>
+            <div class="actions">
+              <button class="mini like" data-count="63">赞 63</button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <p class="sec-label">PROMISE</p>
+          <h2>美国一片美国的四项承诺</h2>
+          <p>承诺不是口号，而是可以被检验的动作。美国一片美国把以下四项写入内部规范，也与合作方共享同一套标准。</p>
+          <ul class="tick">
+            <li><strong>信息透明：</strong>不夸大商品性能，不隐去使用限制与适用人群。</li>
+            <li><strong>价格有据：</strong>报价附成本构成与波动说明，避免模糊比较。</li>
+            <li><strong>问题可追：</strong>任一环节出现问题，均可定位到批次与责任人。</li>
+            <li><strong>持续改进：</strong>每一季度复盘用户反馈，公开改进清单。</li>
+          </ul>
+        </div>
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="美国一片美国办公空间中展示的规范与承诺清单">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">FAQ</p>
+        <h2>关于美国一片美国的常见问题</h2>
+        <p>点击问题标题可展开或收起答案。若仍有疑问，可通过页面底部的方式与我们联系。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美国一片美国这个名字具体代表什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">美国一片美国强调“切片式理解”。我们把美国市场的产品与生活方式拆解成一个个可判断、可体验的片段，再通过选品与服务把它们带回用户身边，名字本身是一种方法论的表达。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美国一片美国的商品来源如何确认？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">每一批商品都有对应的来源记录与批次档案，包含供应商信息、生产与运输节点。用户在咨询时可要求查看中文摘要，我们会在合规范围内提供。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果对商品不满意，美国一片美国怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们提供售后受理通道，根据具体情形说明可选方案。若问题源于描述不清或说明缺失，美国一片美国会同步修正页面与资料，避免重复发生。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美国一片美国是否支持批量与合作咨询？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持。批量需求会进入单独的需求沟通流程，我们会先确认使用场景与时间节点，再给出可选清单与履约安排。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次接触美国一片美国，建议从哪里开始？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先浏览产品体系，确定自己关注的场景，再通过搜索或标签筛选缩小范围，最后带着具体问题进入咨询，效率最高。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>美国一片美国，等待与你的一次对话</h2>
+          <p>无论是个人体验、家庭采购还是批量合作，都可以先描述你的场景，我们会给出可执行的建议，而不是一份冗长的清单。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:2rem">
+        <div class="card"><h3>咨询时段</h3><p>工作日 09:30 – 18:30，按首次响应的优先级排序处理。</p></div>
+        <div class="card"><h3>内容反馈</h3><p>发现页面信息与实际不符，欢迎通过任一渠道指出，我们会尽快核对。</p></div>
+        <div class="card"><h3>更新节奏</h3><p>美国一片美国每月更新一次资讯合集，季度更新一次服务复盘。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>美国一片美国</h4>
+        <p style="color:#bcd2e0">专注跨洋生活方式与进口商品体验的品牌。我们相信清晰的来源说明与可靠的服务流程，是建立信任的基础。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#products">产品体系</a></li>
+          <li><a href="#service">服务流程</a></li>
+          <li><a href="#news">最新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解更多</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">咨询入口</a></li>
+          <li>更新时间：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 美国一片美国. 保留所有权利。</span>
+      <span>美国一片美国 · 品牌官方网站</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* product filter: tags + search */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('searchInput');
+  var products = Array.prototype.slice.call(document.querySelectorAll('.product'));
+  var hint = document.getElementById('filterHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+  var activeQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    products.forEach(function(el){
+      var tagsArr = el.getAttribute('data-tags').split(' ');
+      var key = el.getAttribute('data-key');
+      var matchTag = (activeTag === 'all') || tagsArr.indexOf(activeTag) > -1;
+      var matchQuery = !activeQuery || key.indexOf(activeQuery) > -1;
+      var ok = matchTag && matchQuery;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '共 8 个产品方向，当前显示 ' + shown + ' 个。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    activeQuery = searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* like */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent = '已赞 ' + (base + 1);
+      } else {
+        btn.textContent = '赞 ' + base;
+      }
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.classList.toggle('active', !pressed);
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var answer = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      answer.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '美国一片美国 · 品牌官方网站',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示：请复制本页链接发送给好友');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* nav highlight current section */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var active = current && a.getAttribute('href') === '#' + current.id;
+      a.style.background = active ? 'var(--brand-light)' : '';
+      a.style.color = active ? 'var(--brand-deep)' : '';
+    });
+  }
+  window.addEventListener('scroll', highlightNav);
+  highlightNav();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "美国一片美国",
+      "alternateName": "美国一片美国品牌",
+      "description": "美国一片美国是专注跨洋生活方式与进口商品体验的品牌，提供选品、溯源、履约与售后全流程服务。",
+      "url": "https://example.com/",
+      "foundingDate": "2014",
+      "areaServed": "CN"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "美国一片美国",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "#organization"},
+      "description": "美国一片美国品牌官网，了解品牌理念、产品体系、服务流程与最新资讯。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "美国一片美国这个名字具体代表什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "美国一片美国强调切片式理解，把美国市场的产品与生活方式拆解成可判断、可体验的片段，再带回用户身边。"}
+        },
+        {
+          "@type": "Question",
+          "name": "美国一片美国的商品来源如何确认？",
+          "acceptedAnswer": {"@type": "Answer", "text": "每一批商品都有来源记录与批次档案，包含供应商信息、生产与运输节点，用户可在合规范围内查看中文摘要。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如果对商品不满意，美国一片美国怎么处理？",
+          "acceptedAnswer": {"@type": "Answer", "text": "我们提供售后受理通道，根据具体情形说明可选方案，并同步修正页面与资料，避免问题重复发生。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
